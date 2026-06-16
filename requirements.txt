@@ -2,7 +2,7 @@ streamlit==1.54.0
 opencv-python-headless
 numpy
 scikit-image
-tensorflow
+tensorflow-cpu
 mtcnn
 scikit-learn
 plotly
